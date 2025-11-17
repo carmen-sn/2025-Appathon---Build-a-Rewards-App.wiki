@@ -2,3 +2,7 @@ Consider designing your own flavor of the **Employee Reward** application, the i
 
 
 <img width="900" alt="Persona" src="https://github.com/user-attachments/assets/940b6453-1ca4-4877-8272-62dcde3440b2" />
+
+
+<img width="900" alt="Workflow" src="https://github.com/user-attachments/assets/deb32d05-6473-47a2-9ec6-6fde42dd0861" />
+
