@@ -1,4 +1,4 @@
-### Team collaboration to build an application
+## Let's Build an "Employees Reward App"
 
 This will be your guide and hints on how to Build your own application on the ServiceNow platform using Low Code and Now Assist (AI capabilities). 
 
