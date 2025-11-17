@@ -7,6 +7,7 @@ Consider designing your own flavor of the **Employee Reward** application, the i
 <img width="900" alt="Workflow" src="https://github.com/user-attachments/assets/deb32d05-6473-47a2-9ec6-6fde42dd0861" />
 
 
-<img width="900" alt="Logic" src="https://github.com/user-attachments/assets/88703e8b-6419-49fa-9e8b-5f07f9da3bbd" />
+<img width="822" alt="Reward Logic" src="https://github.com/user-attachments/assets/7a91e048-accc-4058-9faf-cd0a6a19c934" />
+
 
 
