@@ -4,7 +4,9 @@ Click [HERE](https://clabs.link/sgappathon2025-sep-1941-9j6yp) to register for y
 Reservation Code: **6TWZA**
 
 
-<img width="300" alt="Register Screenshot" src="https://github.com/user-attachments/assets/4a8cf0db-4225-4931-af91-fb8a222ec58b" />
+<img width="500" alt="Register Screenshot" src="https://github.com/user-attachments/assets/4a8cf0db-4225-4931-af91-fb8a222ec58b" />
 
-<img width="300"  alt="Instance Screenshot" src="https://github.com/user-attachments/assets/d5dc11dc-b41e-4fb0-95fb-47539748d63e" />
+Please click into the instance **MAGIC link** provided, you might want to bookmark your instance. 
+
+<img width="500"  alt="Instance Screenshot" src="https://github.com/user-attachments/assets/d5dc11dc-b41e-4fb0-95fb-47539748d63e" />
 
