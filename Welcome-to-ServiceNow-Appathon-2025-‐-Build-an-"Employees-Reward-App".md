@@ -1,4 +1,4 @@
-# Team collaboration to build an application. 
+### Team collaboration to build an application
 
 This will be your guide and hints on how to Build your own application on the ServiceNow platform using Low Code and Now Assist (AI capabilities). 
 
