@@ -3,6 +3,9 @@ Click [HERE](https://clabs.link/sgappathon2025-sep-1941-9j6yp) to register for y
 
 Reservation Code: **6TWZA**
 
+<img width="283" alt="QR Code" src="https://github.com/user-attachments/assets/e8d5ea6a-8b60-46ed-ba45-6f57c6cfc7be" />
+
+
 
 <img width="500" alt="Register Screenshot" src="https://github.com/user-attachments/assets/4a8cf0db-4225-4931-af91-fb8a222ec58b" />
 
