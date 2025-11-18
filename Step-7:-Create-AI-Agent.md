@@ -21,3 +21,9 @@ Responsible for determining the most suitable reward for nominated employees by 
 4. Retrieve the reward and recognition policy on reward tiers and redemption details. 
 5. Determine the recommended rewards from which reward tier the user is within the total points range, list out the example rewards.  Display the recommended rewards and reasons for the recommendation.  
 7. Email notify the user of the recommended reward.
+
+# Support AI Agent with Tools
+
+## [Tool #1] Retrieve employee (nominee) recognition nomination record
+<img width="1349" height="726" alt="Screenshot 2025-11-18 at 5 37 51 PM" src="https://github.com/user-attachments/assets/81ffbd13-70d9-47d7-a55b-e63324337cf0" />
+
