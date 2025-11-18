@@ -1,6 +1,9 @@
 
 
-Let's start with the information that will be used by the Ai Agent, a knowledge base article on **Employees Recognition Rewards Policy**:
+Let's start with the information that will be used by the Ai Agent, a knowledge base article on **Employees Recognition Rewards Policy*
+
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/3cc0988b-7c58-41f6-81c7-83ca10d40e2b" />
+
 
 Title of the KB Article: Employees Recognition Rewards Policy
 
