@@ -2,4 +2,4 @@
 * [[Step 1: Get your Team's Instance]]
 * [[Step 2: Design Your App]]
 * [[Step 3: Build Your App]]
-* [[Step 4: Add AI Elements]]
+* [[Step 4: Add User Experience]]
