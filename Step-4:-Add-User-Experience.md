@@ -10,4 +10,4 @@ _- How many points of rewards do you recommend? (Mandatory; Dropdown with fixed 
 _-Any additional information? (multi-line text;  Map this to description)_
 
 
-<img width="1274" height="719" alt="image" src="https://github.com/user-attachments/assets/4d5de65e-6a04-40cf-a075-ca19cbfe94fb" />
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/4d5de65e-6a04-40cf-a075-ca19cbfe94fb" />
