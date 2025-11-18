@@ -17,6 +17,9 @@ Silver | 300–599 | Gift cards, movie tickets
 Gold | 600–999 | Experience vouchers, wellness packages
 Platinum | 1000+ | Travel vouchers, premium gifts
 
+<img width="900"  alt="image" src="https://github.com/user-attachments/assets/d480a0d3-057f-4358-9b99-3cee3487f21f" />
+
+
 When publishing, you might experience this error:
 <img width="600"  alt="image" src="https://github.com/user-attachments/assets/f8070606-ae5b-447e-8b27-230d77d88095" />
 
