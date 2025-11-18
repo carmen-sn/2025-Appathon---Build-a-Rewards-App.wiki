@@ -36,3 +36,6 @@ Responsible for determining the most suitable reward for nominated employees by 
 
 <img width="1200"  alt="image" src="https://github.com/user-attachments/assets/ea2c9fb8-b086-4afc-ac9e-0ff7dd9c4c9c" />
 
+<img width="900"alt="image" src="https://github.com/user-attachments/assets/dcb7fbb9-4b3e-416b-9e48-5397218d8a57" />
+
+
