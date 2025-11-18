@@ -10,4 +10,11 @@ When a record is created in Nominations (**x_snc_employees_0_nominations**) tabl
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/2f559f60-ed9a-4ae9-b0e5-bb5bb4406654" />
 
+Review the workflow configurations, update where required:
+
+
+<img width="900" alt="Screenshot 2025-11-18 at 1 16 41 PM" src="https://github.com/user-attachments/assets/d0e3c46b-a059-44eb-98e3-e8fe081e1696" />
+
+
+<img width="900"alt="Screenshot 2025-11-18 at 1 17 26 PM" src="https://github.com/user-attachments/assets/a0f4deda-7cb5-4581-80ba-47f98662f424" />
 
