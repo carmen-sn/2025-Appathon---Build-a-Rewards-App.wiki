@@ -1,6 +1,12 @@
 
 
-<h3 style="box-sizing: border-box; font-family: Lato, sans-serif; font-weight: bold; line-height: 1.1; color: rgb(21, 25, 32); margin-top: 2.2rem; margin-bottom: 1.1rem; font-size: 2rem; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Reward Tiers and Redemptions</h3><p style="box-sizing: border-box; margin: 0px 0px 1.1rem; color: rgb(21, 25, 32); font-family: Lato, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Accumulated points can be redeemed for rewards under different tiers:</p><div style="box-sizing: border-box; color: rgb(21, 25, 32); font-family: Lato, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div style="box-sizing: border-box;">
+Let's start with the information that will be used by the Ai Agent, a knowledge base article on **Employees Recognition Rewards Policy**:
+
+Title of the KB Article: Employees Recognition Rewards Policy
+
+Reward Tiers and Redemptions
+Accumulated points can be redeemed for rewards under different tiers:
+
 Tier | Total Points Range | Example Rewards
 -- | -- | --
 Bronze | 100–299 | Coffee vouchers, company merchandise
@@ -8,4 +14,4 @@ Silver | 300–599 | Gift cards, movie tickets
 Gold | 600–999 | Experience vouchers, wellness packages
 Platinum | 1000+ | Travel vouchers, premium gifts
 
-</div></div>
+
