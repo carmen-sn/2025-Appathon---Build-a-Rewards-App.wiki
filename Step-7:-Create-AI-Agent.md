@@ -32,4 +32,7 @@ Responsible for determining the most suitable reward for nominated employees by 
 
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/c7b9a87b-03f0-4d35-9b21-5088b25ed501" />
 
+## [Tool #3] Search for Employee Reward and Recognition Policies
+
+<img width="1200"  alt="image" src="https://github.com/user-attachments/assets/ea2c9fb8-b086-4afc-ac9e-0ff7dd9c4c9c" />
 
