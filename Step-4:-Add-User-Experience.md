@@ -2,12 +2,12 @@
 
 This is the AI Prompt, remember to replace the **highlighted text** with those that matches your application data model:
 
-Submit a Reward Nomination for Employee Recognition_
--Destination: Nominations (**x_snc_employees_0_nominations**) Table_
--Who is this nomination for? (Mandatory; Dropdown references the User (sys_user) table; Map this to **nominee** field_
--What Category of Recognition is the Nomination for? (Mandatory; Dropdown with fixed values: **Collaboration, Innovation, Mentoring**; Map this to **recognition_type**) _
-- How many points of rewards do you recommend? (Mandatory; Dropdown with fixed values: **25,50,75,100**; Default: 50; Map this to **points**)_
--Any additional information? (multi-line text;  Map this to description)_
+Submit a Reward Nomination for Employee Recognition
+- Destination: Nominations (**x_snc_employees_0_nominations**) Table
+- Who is this nomination for? (Mandatory; Dropdown references the User (sys_user) table; Map this to **nominee** field
+- What Category of Recognition is the Nomination for? (Mandatory; Dropdown with fixed values: **Collaboration, Innovation, Mentoring**; Map this to **recognition_type**) 
+- How many points of rewards do you recommend? (Mandatory; Dropdown with fixed values: **25,50,75,100**; Default: 50; Map this to **points**)
+- Any additional information? (multi-line text;  Map this to description)
 
 
 <img width="900" alt="image" src="https://github.com/user-attachments/assets/4d5de65e-6a04-40cf-a075-ca19cbfe94fb" />
