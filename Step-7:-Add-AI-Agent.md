@@ -1,7 +1,7 @@
 
 Create a new AI Agent:
 
-**Name: **
+**Name:**
 Employee Reward Recommendation Agent
 
 **Description:**
