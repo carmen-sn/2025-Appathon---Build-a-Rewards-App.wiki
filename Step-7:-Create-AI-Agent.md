@@ -25,7 +25,11 @@ Responsible for determining the most suitable reward for nominated employees by 
 # Support AI Agent with Tools
 
 ## [Tool #1] Retrieve employee (nominee) recognition nomination record
+
 <img width="1200" alt="Screenshot 2025-11-18 at 5 37 51 PM" src="https://github.com/user-attachments/assets/81ffbd13-70d9-47d7-a55b-e63324337cf0" />
 
 ## [Tool #2] Retrieve employee (Nominee) Historical nomination
+
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/c7b9a87b-03f0-4d35-9b21-5088b25ed501" />
+
 
