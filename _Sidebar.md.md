@@ -3,3 +3,6 @@
 * [[Step 2: Design Your App]]
 * [[Step 3: Build Your App]]
 * [[Step 4: Add User Experience]]
+* [[Step 5: Add a Workflow]]
+* [[Step 6: Add Reward Policy Reward Article]]
+* [[Step 7: Create AI Agent]]
