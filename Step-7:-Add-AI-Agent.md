@@ -1,5 +1,9 @@
 
-Create a new AI Agent:
+<img width="900" alt="image" src="https://github.com/user-attachments/assets/a9708dfe-a6a6-4586-a9cf-022b0d2b5f38" />
+
+
+
+The details to create a new AI Agent:
 
 **Name:**
 Employee Reward Recommendation Agent
